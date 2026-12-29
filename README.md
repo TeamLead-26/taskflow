@@ -1,6 +1,14 @@
-# React + TypeScript + Vite
+# TaskFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A team task management web app built with React and TypeScript.
+
+## Run the project locally
+
+1. Clone the repository and open the folder: `git clone https://github.com/TeamLead-26/taskflow.git` then `cd taskflow`
+2. Install Node.js 20.19+ or 22.12+ (required by Vite).
+3. Install the exact dependency versions: `npm ci`
+4. Start the dev server: `npm run dev`
+Other scripts: `npm run build`, `npm run lint`, `npm run preview`.
 
 Currently, two official plugins are available:
 
